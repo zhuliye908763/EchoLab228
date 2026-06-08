@@ -1,0 +1,1 @@
+round1	accuracy:0.2461	energy:609559.64	AOI:12576.00	reward:788.42	data:26664
