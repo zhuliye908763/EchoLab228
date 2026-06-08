@@ -1,0 +1,13 @@
+round1	accuracy:0.3583	energy:1254197.26	AOI:10671.00	reward:12102.32	data:23545
+round2	accuracy:0.2446	energy:2228636.21	AOI:30783.00	reward:23245.51	data:41222
+round3	accuracy:0.3042	energy:2306442.87	AOI:51159.00	reward:23353.19	data:41753
+round4	accuracy:0.2541	energy:2273853.47	AOI:71424.00	reward:23295.53	data:41512
+round5	accuracy:0.2956	energy:2200609.22	AOI:91061.00	reward:22597.66	data:40275
+round6	accuracy:0.4064	energy:2245298.67	AOI:110907.00	reward:22787.76	data:40699
+round7	accuracy:0.3849	energy:2212718.02	AOI:130590.00	reward:22604.19	data:40349
+round8	accuracy:0.3913	energy:2195833.39	AOI:150436.00	reward:22933.54	data:40686
+round9	accuracy:0.2183	energy:2300242.44	AOI:171151.00	reward:23889.61	data:42426
+round10	accuracy:0.2036	energy:2342970.06	AOI:192274.00	reward:24345.62	data:43233
+round11	accuracy:0.2313	energy:2182461.34	AOI:211565.00	reward:22099.26	data:39575
+round12	accuracy:0.3746	energy:2052551.25	AOI:230182.00	reward:21553.79	data:38236
+round13	accuracy:0.3870	energy:2289732.19	AOI:250593.00	reward:23475.62	data:41828
